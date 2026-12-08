@@ -1,6 +1,6 @@
 // script.js
     (() => {
-      const baseAmount = 18900.0;
+      const baseAmount = 18500.0;
       const officeDeliveryCost = 500.0;
       const homeDeliveryCosts = {
 
